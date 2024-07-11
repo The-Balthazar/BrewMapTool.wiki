@@ -1,4 +1,4 @@
-*BrewMapTool* extracts 10 images from `scmap` files; 5 of which `raw` files. The following are the properties of the textures from *Snoey Triangle*, a 512×512 ogrid map (~10&nbsp;KM), in the order they appear within the `scmap` binary. 
+*BrewMapTool* extracts 10 images from `scmap` files; 5 of which `raw` files. The following are the properties of the textures from *Snoey Triangle*, a 512×512 ogrid map (~10&nbsp;KM), in the order they appear within the `scmap` binary. The non-`raw` images don't have to be a specific size, however the texture masks will get resized to the listed values. The preview image can be any format that the UI can handle, including `jpg`, `png`, `bmp`, `tga`, and `dds`.
 
 ## Preview image
 ![previewImage](https://github.com/The-Balthazar/BrewMapTool/assets/11473693/48b2fbc3-771e-4aea-b7ae-3f3b322f4210)
