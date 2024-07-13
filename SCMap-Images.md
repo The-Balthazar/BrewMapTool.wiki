@@ -17,6 +17,7 @@
 * **Filename**: `normalMap.dds`
 * **Dimensions**: `size`×`size`
 * **Format**: RGBA DXT5/BC3
+* **Note**: This file is unused, and neither the repacker nor game require it, but some other tools assume it exists.
 
 ## Texture mask 1
 ![textureMaskLow](https://github.com/The-Balthazar/BrewMapTool/assets/11473693/1f7666ca-7345-469f-be65-4b4bd2df4df9)
